@@ -70,4 +70,4 @@ Simple and fun browser-based game for beginners learning JavaScript logic and fr
 
 ## 👨‍💻 Author
 
-Made with ❤️ by Pritam
+Made with ❤️ by Bhola kumar
